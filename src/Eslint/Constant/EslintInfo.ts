@@ -7,6 +7,6 @@
  */
 
 export class EslintInfo {
-    static readonly VERSION = '26.1.75' as const;
-    static readonly VERSION_BUILD_DATE_TIME = 'December 13 2026 19:17:31 MST' as const;
+    static readonly VERSION = '26.1.76' as const;
+    static readonly VERSION_BUILD_DATE_TIME = 'December 15 2026 01:10:26 MST' as const;
 }
