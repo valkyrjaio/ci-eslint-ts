@@ -1,6 +1,14 @@
 # Release Notes for 26.x
 
-## [Unreleased](https://github.com/valkyrjaio/ci-eslint-ts/compare/v26.1.78...26.x)
+## [Unreleased](https://github.com/valkyrjaio/ci-eslint-ts/compare/v26.1.79...26.x)
+
+## [v26.1.79](https://github.com/valkyrjaio/ci-eslint-ts/compare/v26.1.78...v26.1.79) - 2026-12-18
+
+* [Workflow] ci: Run the cherry-pick when a pull request merges by [@MelechMizrachi](https://github.com/MelechMizrachi) in https://github.com/valkyrjaio/ci-eslint-ts/pull/163
+* [Workflow] ci: Update .github workflow refs to v26.28.2 by [@valkyrja-volundr](https://github.com/valkyrja-volundr)[bot] in https://github.com/valkyrjaio/ci-eslint-ts/pull/172
+* [Workflow] ci: Update .github workflow refs to v26.28.3 by [@valkyrja-volundr](https://github.com/valkyrja-volundr)[bot] in https://github.com/valkyrjaio/ci-eslint-ts/pull/173
+* [Dependency] build: Update npm dependencies by [@valkyrja-volundr](https://github.com/valkyrja-volundr)[bot] in https://github.com/valkyrjaio/ci-eslint-ts/pull/175
+* [Workflow] ci: Update .github workflow refs to v26.29.0 by [@valkyrja-volundr](https://github.com/valkyrja-volundr)[bot] in https://github.com/valkyrjaio/ci-eslint-ts/pull/177
 
 ## [v26.1.78](https://github.com/valkyrjaio/ci-eslint-ts/compare/v26.1.77...v26.1.78) - 2026-12-17
 
