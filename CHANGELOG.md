@@ -1,6 +1,10 @@
 # Release Notes for 26.x
 
-## [Unreleased](https://github.com/valkyrjaio/ci-eslint-ts/compare/v26.1.80...26.x)
+## [Unreleased](https://github.com/valkyrjaio/ci-eslint-ts/compare/v26.1.81...26.x)
+
+## [v26.1.81](https://github.com/valkyrjaio/ci-eslint-ts/compare/v26.1.80...v26.1.81) - 2026-12-20
+
+* [Dependency] build: Update npm dependencies by [@valkyrja-volundr](https://github.com/valkyrja-volundr)[bot] in https://github.com/valkyrjaio/ci-eslint-ts/pull/183
 
 ## [v26.1.80](https://github.com/valkyrjaio/ci-eslint-ts/compare/v26.1.79...v26.1.80) - 2026-12-19
 
