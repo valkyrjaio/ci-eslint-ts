@@ -1,6 +1,10 @@
 # Release Notes for 26.x
 
-## [Unreleased](https://github.com/valkyrjaio/ci-eslint-ts/compare/v26.1.87...26.x)
+## [Unreleased](https://github.com/valkyrjaio/ci-eslint-ts/compare/v26.1.88...26.x)
+
+## [v26.1.88](https://github.com/valkyrjaio/ci-eslint-ts/compare/v26.1.87...v26.1.88) - 2026-12-31
+
+* [Workflow] ci: Update .github workflow refs to v26.31.0 by [@valkyrja-volundr](https://github.com/valkyrja-volundr)[bot] in https://github.com/valkyrjaio/ci-eslint-ts/pull/203
 
 ## [v26.1.87](https://github.com/valkyrjaio/ci-eslint-ts/compare/v26.1.86...v26.1.87) - 2026-12-29
 
